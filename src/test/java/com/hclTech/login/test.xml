@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+ 
+<suite name="Grouped Suite">
+ 
+<test name="SmokeGroup Test">
+ 
+<groups>
+ 
+<run>
+ 
+<include name="smoke"/>
+ 
+</run>
+ 
+</groups>
+ 
+<classes>
+ 
+<class name="GroupedTests"/>
+ 
+</classes>
+ 
+</test>
+ 
+</suite>
